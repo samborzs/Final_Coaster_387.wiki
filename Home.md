@@ -1,1 +1,3 @@
-Welcome to the Coaster-Final wiki!
+### Welcome to the Coaster
+
+For my final project, i plan on adding on to my midterm by adding a heating component to my self-cooling coaster. The component will be another peltier, used on the same arduino for the cooling coaster. What will control when the coaster is heating or cooling is a slide switch that should be able to turn one peltier on and another peltier off. Also for an external power source, rechargeable batteries will be used instead of a 9 volt because more power is needed for the peltiers to work efficiently.
