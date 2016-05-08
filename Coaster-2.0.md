@@ -12,7 +12,7 @@ From my previous rendition, I used a pushbutton to activate my circuit. The push
 
 ### NiMh Rechargeable Batteries
 
-The aspect of my midterm, was using a 9-volt battery and arduino power source. This time I am using 4 Nickel Metal Hydride rechargeable batteries. These batteries hold a higher energy density than typical nickel cadmium batteries, which this allows the peltier to function more efficiently. //The higher energy density allows//Along with these batteries being used, the 5 volt source is being used in conjunction with them to send a strong enough signal to the peltier. Product wise, if my coaster was ever sold, it would be cheaper in the long run to have a rechargeable battery than having to replace it after many uses.
+The aspect of my midterm, was using a 9-volt battery and arduino power source. This time I am using 4 Nickel Metal Hydride rechargeable batteries. These batteries hold a higher energy density than typical nickel cadmium batteries, which this allows the peltier to function more efficiently. Along with these batteries being used, the 5 volt source is being used in conjunction with them to send a strong enough signal to the peltier. Product wise, if my coaster was ever sold, it would be cheaper in the long run to have a rechargeable battery than having to replace it after many uses.
 
 ### How to make this even better
 
