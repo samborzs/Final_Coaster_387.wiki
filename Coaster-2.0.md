@@ -4,7 +4,7 @@ After my midterm, I was thinking on how i could improve upon it with what I knew
 
 ### 2 Peltiers
 
-Instead of using one peltier like in my midterm, I am using two where one is hot and one is cold. The way the peltier will work is that the cold side will absorb any amount of heat applied to its side, thus producing heat on the hot side. The problem with using a thick piece of aluminum as my coaster, was that the heat transfer for the cooling was not as strong since the metal was naturally cold. I did change out the top metal plate with a small metal lid from a tin i had , and it was able to produce better results. The hot side worked more easily, since the metal could react better to heat than a constant cold force to cause change in the temperature. When being tested, a difference could be felt when using the hot side as a warming coaster. 
+Instead of using one peltier like in my midterm, I am using two where one is hot and one is cold. The way the peltier will work is that the cold side will absorb any amount of heat applied to its side, thus producing heat on the hot side. The problem with using a thick piece of aluminum as my coaster, was that the heat transfer for the cooling was not as strong since the metal was naturally cold. I did change out the top metal plate with a small metal lid from a tin i had , and it was able to produce better results. The hot side worked more easily, since the metal could react better to heat than a constant cold force to cause change in the temperature. When being tested, differences in temperature could be felt from both sides.
 
 ### Slide Switch
 
