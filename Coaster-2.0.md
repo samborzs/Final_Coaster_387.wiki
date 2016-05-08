@@ -4,6 +4,12 @@ After my midterm, I was thinking on how i could improve upon it with what I knew
 
 ### 2 peltiers
 
+Instead of using one peltier like in my midterm, I am using two where one is hot and one is cold. The way the peltier will work is that the cold side will absorb any amount of heat applied to its side, thus producing heat on the hot side. The problem with using a thick piece of aluminum as my coaster, was that the heat transfer for the cooling was not as strong since the metal was naturally cold. I did change out the top metal plate with a small metal lid from a tin i had , and it was able to produce better results. The hot hot side worked more easily, since the metal could react better to heat than a constant cold force to cause change in the temperature. When being tested, a difference could be felt when using the hot side as a warming coaster. 
+
 ### Slide Switch
 
+From my midterm, I used a pushbutton to activate my circuit. The pushButton was terribly inefficient in that I had to push the button down for a period of time to cool down my coaster. On my new design, I am using a slide switch that can switch it from hot to cold. The slide switch I am using is a two stage slide switch, which can only turn one peltier off and the other one on, and not both off at the same time. Using this toggle switch, it has allowed for hands free aspect of letting circuit work and heat up or cool down for long periods of time.
+
 ### NiMh Rechargeable Batteries
+
+Previously on my midterm, I used a 9-volt battery and arduino power source. This time I am using 4 Nickel Metal Hydride rechargeable batteries. These batteries hold more of a charge over 9-volts however, they produce a lower voltage. Also the power drain allows for multiple use and 
