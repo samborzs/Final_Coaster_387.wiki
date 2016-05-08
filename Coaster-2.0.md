@@ -8,8 +8,15 @@ Instead of using one peltier like in my midterm, I am using two where one is hot
 
 ### Slide Switch
 
-From my midterm, I used a pushbutton to activate my circuit. The pushButton was terribly inefficient in that I had to push the button down for a period of time to cool down my coaster. On my new design, I am using a slide switch that can switch it from hot to cold. The slide switch I am using is a two stage slide switch, which can only turn one peltier off and the other one on, and not both off at the same time. Using this toggle switch, it has allowed for hands free aspect of letting circuit work and heat up or cool down for long periods of time.
+From my midterm, I used a pushbutton to activate my circuit. The pushButton was terribly inefficient in that I had to push the button down for a period of time to cool down my coaster. On my new design, I am using a slide switch that can switch it from hot to cold. The slide switch I am using is a two stage slide switch, which can only turn one peltier off and the other one on, and not both off at the same time. Using this toggle switch, it has allowed for hands free aspect of letting circuit work and heat up or cool down for long periods of time. the only problem with the slide switch is that there is no position to completely take the current off, and that is because three stage slide switches are tough to come and for simplicity one slide switch is more efficient than two.
 
 ### NiMh Rechargeable Batteries
 
 Previously on my midterm, I used a 9-volt battery and arduino power source. This time I am using 4 Nickel Metal Hydride rechargeable batteries. These batteries hold more of a charge over 9-volts however, they produce a lower voltage. Also the power drain allows for multiple use and 
+
+### How to make this even better
+
+!. use a polarity switcher, to allow for more efficiency than a designated one.
+2. use more peltiers, peltiers efficiency is small, and with more hooked up in a circuit, the more energy produced.
+3. Use lithium ion rechargeable batteries, these ones have the highest efficiency comparing them to NiMh batteries
+4. use thinner aluminum, this problem is not a huge one if a polarity switcher is being used, which would allow the peltier to pretty much absorb and re-release its own heat.
