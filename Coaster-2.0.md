@@ -16,7 +16,8 @@ Previously on my midterm, I used a 9-volt battery and arduino power source. This
 
 ### How to make this even better
 
-!. use a polarity switcher, to allow for more efficiency than a designated one.
-2. use more peltiers, peltiers efficiency is small, and with more hooked up in a circuit, the more energy produced.
-3. Use lithium ion rechargeable batteries, these ones have the highest efficiency comparing them to NiMh batteries
-4. use thinner aluminum, this problem is not a huge one if a polarity switcher is being used, which would allow the peltier to pretty much absorb and re-release its own heat.
+    1. use a polarity switcher, to allow for more efficiency than a designated one.
+    2. use more peltiers, peltiers efficiency is small, and with more hooked up in a circuit, the more energy produced.
+    3. Use lithium ion rechargeable batteries, these ones have the highest efficiency comparing them to NiMh batteries
+    4. use thinner aluminum, this problem is not a huge one if a polarity switcher is being used, which would allow the 
+       peltier to absorb and re-release its own heat that it produced. 
