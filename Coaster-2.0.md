@@ -12,7 +12,7 @@ From my midterm, I used a pushbutton to activate my circuit. The pushButton was 
 
 ### NiMh Rechargeable Batteries
 
-Previously on my midterm, I used a 9-volt battery and arduino power source. This time I am using 4 Nickel Metal Hydride rechargeable batteries. These batteries hold more of a charge over 9-volts however, they produce a lower voltage. Also the power drain allows for multiple use and 
+Previously on my midterm, I used a 9-volt battery and arduino power source. This time I am using 4 Nickel Metal Hydride rechargeable batteries. These batteries hold a higher energy density than typical nickel cadmium batteries, which this allows the peltier to function more efficiently. Along with these batteries being used, the 5 volt source is being used in conjunction with them to send a strong enough signal to the peltier
 
 ### How to make this even better
 
